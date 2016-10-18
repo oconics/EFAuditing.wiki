@@ -17,6 +17,14 @@
 * Each audit row will store the action.  Valid actions are: Create, Update, Delete​
 * Note: Soft deletes will get stored as an Update
 
+## Table Schema
+* EventDateTime	The date and time that the event occurred
+* EventType	The type of the event - e.g. Create, Update, Delete
+* UserName	The username of the User who performed the event
+* TableName	The name of the Entity 
+* EntityId	The Id of the Entity
+* Differences	A serialized Json payload of the differences between states
+
 ## Exclusions (Opt-Out Model)
 
 * There is a requirement to omit certain entities and fields from Auditing.  This is to ensure that fields such as ETL-* fields and Tables such as the ErrorLog are not subject to auditing.​
