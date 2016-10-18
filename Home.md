@@ -18,6 +18,8 @@
 * Note: Soft deletes will get stored as an Update
 
 ## Table Schema
+The AuditLog table will include the following columns:
+
 * **EventDateTime**	The date and time that the event occurred
 * **EventType**	The type of the event - e.g. Create, Update, Delete
 * **UserName**	The username of the User who performed the event
